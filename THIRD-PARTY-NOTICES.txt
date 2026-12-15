@@ -1,0 +1,5 @@
+Three.js r184: d3b629c0c2097cec664ad16369bb6eae3b10e335; see reference/LICENSE.
+Monjori by Mic: https://www.pouet.net/prod.php?which=52761
+Shader adapted from https://github.com/mrdoob/three.js/blob/d3b629c0c2097cec664ad16369bb6eae3b10e335/examples/webgl_shader.html
+Webcam layout adapted from https://github.com/mrdoob/three.js/blob/d3b629c0c2097cec664ad16369bb6eae3b10e335/examples/webgl_materials_video_webcam.html
+The webcam demo requires an explicit click and browser grant. It does not record or upload camera frames.
