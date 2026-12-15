@@ -7,4 +7,5 @@ Memorial Church HDR by Paul Debevec: https://www.pauldebevec.com/Research/HDR/ .
 Cube panorama and Earth map: see pinned official source example and original file linked in gallery; not included.
 Caravaggio, Basket of Fruit: faithful public-domain reproduction (embedded file credit points to Wikimedia Commons), https://commons.wikimedia.org/wiki/File:Canestra_di_frutta_(Caravaggio).jpg . Pinned r184 derivative bundled.
 FloorsCheckerboard_S_Diffuse.jpg: original r184 checkerboard is not bundled; user-authorized local input only.
+Convex disc.png and custom attributes water.jpg: original r184 files are not bundled; local input only.
 The webcam is not started automatically, recorded, or uploaded.
