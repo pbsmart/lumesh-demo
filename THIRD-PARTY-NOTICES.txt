@@ -1,11 +1,11 @@
 Three.js r184: d3b629c0c2097cec664ad16369bb6eae3b10e335, MIT; see reference/LICENSE.
 Monjori by Mic: https://www.pouet.net/prod.php?which=52761
-Video: LHC tunnel, source commit and public-use note https://github.com/mrdoob/three.js/commit/6f2ec7584e5a6463bf5f99b1a521f16cad432d65 . Loaded from the pinned original repository, not re-hosted.
-TIFF fixtures use pinned Three.js upstream assets, never uploaded by the browser. UTIF.js © 2017 Photopea, MIT, see reference/UTIF-LICENSE.txt. https://github.com/photopea/UTIF.js .
-Abandoned Equirectangular by Jón Ragnarsson: https://www.flickr.com/photos/jonragnarsson/2294472375/ ; CC BY-NC-SA 2.0 https://creativecommons.org/licenses/by-nc-sa/2.0/ . Not included; user-authorized local input only.
-Memorial Church HDR by Paul Debevec: https://www.pauldebevec.com/Research/HDR/ . Not included; user-authorized local input only.
-Cube panorama and Earth map: see pinned official source example and original file linked in gallery; not included.
+Video: LHC tunnel, source commit and public-use note https://github.com/mrdoob/three.js/commit/6f2ec7584e5a6463bf5f99b1a521f16cad432d65 . Bundled, unmodified, from the pinned original repository.
+TIFF fixtures are bundled unmodified from the pinned Three.js examples. UTIF.js © 2017 Photopea, MIT, see reference/UTIF-LICENSE.txt. https://github.com/photopea/UTIF.js .
+Abandoned Equirectangular by Jón Ragnarsson: https://www.flickr.com/photos/jonragnarsson/2294472375/ ; CC BY-NC-SA 2.0 https://creativecommons.org/licenses/by-nc-sa/2.0/ . Bundled unmodified for this non-commercial demo with attribution and license links.
+Memorial Church HDR by Paul Debevec: https://www.pauldebevec.com/Research/HDR/ . Original HDR bundled unmodified; see the source terms.
+Cube panorama and Earth map: bundled unmodified from the pinned official examples. See original source paths and author information at https://github.com/mrdoob/three.js/tree/d3b629c0c2097cec664ad16369bb6eae3b10e335/examples/textures .
 Caravaggio, Basket of Fruit: faithful public-domain reproduction (embedded file credit points to Wikimedia Commons), https://commons.wikimedia.org/wiki/File:Canestra_di_frutta_(Caravaggio).jpg . Pinned r184 derivative bundled.
-FloorsCheckerboard_S_Diffuse.jpg: original r184 checkerboard is not bundled; user-authorized local input only.
-Convex disc.png and custom attributes water.jpg: original r184 files are not bundled; local input only.
+FloorsCheckerboard_S_Diffuse.jpg: original r184 checkerboard, bundled unmodified.
+Convex disc.png and custom attributes water.jpg: bundled unmodified from the pinned official examples.
 The webcam is not started automatically, recorded, or uploaded.
