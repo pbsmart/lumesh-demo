@@ -5,4 +5,6 @@ TIFF fixtures use pinned Three.js upstream assets, never uploaded by the browser
 Abandoned Equirectangular by Jón Ragnarsson: https://www.flickr.com/photos/jonragnarsson/2294472375/ ; CC BY-NC-SA 2.0 https://creativecommons.org/licenses/by-nc-sa/2.0/ . Not included; user-authorized local input only.
 Memorial Church HDR by Paul Debevec: https://www.pauldebevec.com/Research/HDR/ . Not included; user-authorized local input only.
 Cube panorama and Earth map: see pinned official source example and original file linked in gallery; not included.
+Caravaggio, Basket of Fruit: faithful public-domain reproduction (embedded file credit points to Wikimedia Commons), https://commons.wikimedia.org/wiki/File:Canestra_di_frutta_(Caravaggio).jpg . Pinned r184 derivative bundled.
+FloorsCheckerboard_S_Diffuse.jpg: original r184 checkerboard is not bundled; user-authorized local input only.
 The webcam is not started automatically, recorded, or uploaded.
