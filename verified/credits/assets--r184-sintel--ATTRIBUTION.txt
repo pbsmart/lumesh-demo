@@ -1,0 +1,16 @@
+Sintel teaser — © copyright Blender Foundation | durian.blender.org
+Licensed under Creative Commons Attribution 3.0 Unported:
+https://creativecommons.org/licenses/by/3.0/
+
+Blender Foundation release and reuse:
+https://durian.blender.org/news/sintel-teaser/
+https://durian.blender.org/sharing/
+Soundtrack credit: Jan Morgenstern (credited by the Blender Foundation).
+The renderer example decodes the video track, does not play back audio,
+and embeds the exact unmodified 52-second teaser container that is already
+used by the three.js r184 example:
+https://github.com/mrdoob/three.js/blob/d3b629c0c2097cec664ad16369bb6eae3b10e335/examples/textures/sintel.mp4
+Asset Git blob 5418f94f58f2b08c6915e2089aee8d2debb3ecdb, 3332038 bytes.
+Original three.js repository introduction: 4af8f5406b731f75c13a1d94b88a19556e1b0be1.
+This is not the complete 15-minute film. No license is granted for Blender
+trademarks, and the source video has not been relicensed by this project.

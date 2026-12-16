@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumesh WebGPU · Frame Difference</title>
+<style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#080808;color:white;font:14px system-ui}
+canvas{display:block;touch-action:none}
+#info,#settings{position:fixed;z-index:2;color:#fff;background:#111;padding:10px 14px}
+#info{top:8px;left:50%;transform:translateX(-50%);text-align:center;pointer-events:none}
+#info small{display:block;margin-top:4px}
+#settings{top:8px;right:8px;border:1px solid #777}
+#settings label{display:grid;grid-template-columns:auto 70px 34px;gap:8px;align-items:center;margin-top:5px}
+#speed{accent-color:#eee;width:100%}
+</style>
+  <script type="module" crossorigin src="../assets/webgpu_postprocessing_difference-DETup9lv.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/NodeFrame-8Y1OJTOB.js">
+  <link rel="modulepreload" crossorigin href="../assets/SceneDraws-BkFdy3fW.js">
+  <link rel="modulepreload" crossorigin href="../assets/ShadowViews-DR6ZctPN.js">
+  <link rel="modulepreload" crossorigin href="../assets/Texture-CJaQm7iS.js">
+  <link rel="modulepreload" crossorigin href="../assets/BoxGeometry-Ct-UkDUK.js">
+  <link rel="modulepreload" crossorigin href="../assets/leafVelocity-CfzvE1rK.js">
+  <link rel="modulepreload" crossorigin href="../assets/WebGPURenderer-DDGSPhuO.js">
+  <link rel="modulepreload" crossorigin href="../assets/OrbitControls-4r2E7iyD.js">
+</head>
+<body>
+<div id="info"><strong>Difference</strong><small>Saturated color of objects according to the difference from one frame to another.</small></div>
+<div id="settings"><strong>Settings</strong><label for="speed">speed <input type="range" id="speed" min="0" max="2" step="0.01" value="0"><output id="speed-value">0.00</output></label></div>
+</body>
+</html>

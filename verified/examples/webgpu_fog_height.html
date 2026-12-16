@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<script type="module" crossorigin src="../assets/webgpu_fog_height-BSX1zjHF.js"></script>
+<link rel="modulepreload" crossorigin href="../assets/NodeFrame-8Y1OJTOB.js">
+<link rel="modulepreload" crossorigin href="../assets/SceneDraws-BkFdy3fW.js">
+<link rel="modulepreload" crossorigin href="../assets/BoxGeometry-Ct-UkDUK.js">
+<link rel="modulepreload" crossorigin href="../assets/ShadowViews-DR6ZctPN.js">
+<link rel="modulepreload" crossorigin href="../assets/Texture-CJaQm7iS.js">
+<link rel="modulepreload" crossorigin href="../assets/leafVelocity-CfzvE1rK.js">
+<link rel="modulepreload" crossorigin href="../assets/WebGPURenderer-DDGSPhuO.js">
+<link rel="modulepreload" crossorigin href="../assets/OrbitControls-4r2E7iyD.js">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumesh · Height Fog</title>
+<style>
+body{margin:0;color:#000;background:#ffdfc1;font:13px/1.45 system-ui}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+header{position:absolute;top:12px;left:0;right:0;text-align:center;pointer-events:none}
+fieldset{position:absolute;top:58px;right:12px;background:#fff;border:1px solid #000;border-radius:0;z-index:1}
+label{display:grid;grid-template-columns:62px 96px 44px;align-items:center;gap:5px;margin:5px 0}
+input{accent-color:#000;margin:0}output{text-align:right;font-variant-numeric:tabular-nums}
+</style>
+<header id="info"><b>Lumesh · Height Fog</b><br>Exponential height fog · WebGPU</header>
+<fieldset><legend>Fog Settings</legend>
+<label for="density">Density <input type="range" id="density" min=".001" max=".1" step=".0001" value=".04"><output id="density-value"></output></label>
+<label for="height">Height <input type="range" id="height" min="-5" max="5" step=".01" value="2"><output id="height-value"></output></label>
+</fieldset>
+</html>

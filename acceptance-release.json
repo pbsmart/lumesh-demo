@@ -1,0 +1,50 @@
+{
+  "privateVersion": "c5f2084",
+  "legacyVisible": 64,
+  "added": [
+    "webgpu_materials_arrays",
+    "webgpu_multiple_canvas",
+    "webgpu_multiple_elements",
+    "webgl_multiple_elements",
+    "webgl_clipculldistance",
+    "webgl_buffergeometry_drawrange",
+    "webgl_custom_attributes_lines",
+    "webgl_buffergeometry_points_interleaved",
+    "webgl_buffergeometry_uint",
+    "webgpu_depth_texture",
+    "webgpu_postprocessing_difference",
+    "webgpu_fog_height",
+    "webgl_postprocessing_afterimage",
+    "webgl_postprocessing_sobel",
+    "webgpu_reversed_depth_buffer",
+    "webgpu_postprocessing",
+    "webgpu_morphtargets",
+    "webgl_loader_gcode",
+    "webgpu_texturegrad",
+    "webgpu_rtt",
+    "webgl_lod",
+    "webgpu_compute_sort_bitonic",
+    "misc_raycaster_helper",
+    "webgl_loader_bvh",
+    "webgpu_video_frame",
+    "webgl_loader_ttf",
+    "webgpu_shadow_contact"
+  ],
+  "held": [
+    "webgl_loader_amf",
+    "webgl_loader_mdd",
+    "webgl_loader_texture_tga"
+  ],
+  "legacyExtras": [
+    "webgl_multiple_views",
+    "misc_controls_pointerlock",
+    "misc_controls_transform",
+    "webgl_geometry_shapes",
+    "webgl_materials_toon",
+    "webgl_modifier_tessellation",
+    "webgl_geometry_nurbs",
+    "webgl_geometry_text_stroke"
+  ],
+  "total": 99,
+  "originalCatalog": 577
+}

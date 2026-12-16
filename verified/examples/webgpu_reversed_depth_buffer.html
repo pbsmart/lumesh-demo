@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<script type="module" crossorigin src="../assets/webgpu_reversed_depth_buffer-D7zxRbx0.js"></script>
+<link rel="modulepreload" crossorigin href="../assets/NodeFrame-8Y1OJTOB.js">
+<link rel="modulepreload" crossorigin href="../assets/SceneDraws-BkFdy3fW.js">
+<link rel="modulepreload" crossorigin href="../assets/ShadowViews-DR6ZctPN.js">
+<link rel="modulepreload" crossorigin href="../assets/Texture-CJaQm7iS.js">
+<link rel="modulepreload" crossorigin href="../assets/leafVelocity-CfzvE1rK.js">
+<link rel="modulepreload" crossorigin href="../assets/WebGPURenderer-DDGSPhuO.js">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumesh · Reverse Depth Buffer</title>
+<style>
+body{margin:0;color:#fff;background:#000;font:13px/1.45 system-ui}
+main{display:flex}
+main div{width:33%;display:inline-block;position:relative}
+h2{position:absolute;bottom:1em;width:100%;text-align:center;z-index:1;font:600 17px system-ui;pointer-events:none}
+header{position:absolute;top:12px;left:0;right:0;text-align:center;z-index:2;pointer-events:none}
+canvas{display:block}
+</style>
+<main>
+<div id="normal"><h2>normal z-buffer</h2></div>
+<div id="logarithmic"><h2>logarithmic z-buffer</h2></div>
+<div id="reverse"><h2>reverse z-buffer</h2></div>
+</main>
+<header id="info"><b>Lumesh · Reverse Depth Buffer</b><br>Compare depth precision as near-coplanar surfaces rotate.</header>
+</html>

@@ -1,0 +1,26 @@
+Lumesh example demonstrations — asset and third-party notices
+Reference pin Three.js r184 d3b629c0c2097cec664ad16369bb6eae3b10e335.
+These static bundles contain only published demo runtime output and attributable assets, not the private source tree.
+
+Sintel teaser: © copyright Blender Foundation | durian.blender.org, CC BY 3.0; music Jan Morgenstern, no audio output in this demo.
+KenPixel Regular v1: © Kenney 2011, historical CC BY-SA 3.0; unchanged original font.
+BVH: CMU Graphics Lab Motion Capture Database, NSF EIA-0196217. Do not resell the data directly (including in converted form).
+3DBenchy: underlying model CC0 (3dbenchy.com/license); original Three.js sliced sample Tentone with historic MIT and CMU/font/film notices kept separate.
+Original Three.js material and Stats/lil-gui notices and vendor notices are in this directory and the preceding release's THIRD-PARTY-NOTICES.txt.
+
+THREE-R184-MIT.txt
+MULTIPLE-CANVAS-THREE-LICENSE.txt
+vendor--stats-r184--LICENSE.txt
+assets--r184-gcode--THREE-MIT-2017.txt
+assets--r184-gcode--THREE-MIT-2026.txt
+assets--r184-lod--THREE-MIT.txt
+assets--r184-bvh--CMU-MOTION-TERMS.txt
+assets--r184-sintel--ATTRIBUTION.txt
+vendor--r184-mp4box--LICENSE.txt
+assets--r184-kenpixel--ATTRIBUTION.txt
+vendor--kenpixel-ttf--CODEPOINTAT-MIT.txt
+vendor--kenpixel-ttf--EARCUT-ISC.txt
+vendor--kenpixel-ttf--OPENTYPE-MIT.txt
+vendor--kenpixel-ttf--TINY-INFLATE-MIT.txt
+assets--r184-three-js-glyphs-LICENSE.txt
+vendor--lil-gui-LICENSE.txt

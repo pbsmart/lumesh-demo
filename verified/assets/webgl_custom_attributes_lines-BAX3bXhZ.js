@@ -1,0 +1,16 @@
+import{S as x}from"./SceneDraws-BkFdy3fW.js";import{P as C,C as R,B as A,a as c,R as G,M}from"./NodeFrame-8Y1OJTOB.js";import"./leafVelocity-CfzvE1rK.js";import{WebGLRenderer as P}from"./Lumesh.WebGL-BBtt0PNW.js";import{S as W}from"./stats.module--VATS4Kh.js";import"./ShadowViews-DR6ZctPN.js";import"./RenderTarget-3D02oGfi.js";const l=await fetch(new URL(""+new URL("r184-three-js-glyphs-BsFIpSg_.f32pack",import.meta.url).href,import.meta.url));if(!l.ok||!l.body)throw new Error("Unable to read the original fixed glyph asset");const w=await new Response(l.body.pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();if(w.byteLength!==106572*12)throw new Error("Invalid original glyph position count");const F=new DataView(w),i=new Float32Array(106572*3);for(let e=0;e<i.length;e++)i[e]=F.getFloat32(e*4,!0);const d=document.createElement("canvas"),f=document.querySelector("#container");f.append(d);const v=new W;f.append(v.dom);const b=new URLSearchParams(location.search),n=new P({canvas:d,canvasAntialias:b.has("single-sample")?"none":"native",blendColorSpace:"display",culling:"none"});await n.init();const j=d.getContext("webgl2"),r=new C(30,innerWidth/innerHeight,1,1e4);r.position.z=400;const m=new x;m.background=new R(328965);const y=new A,a=new Float32Array(i.length),p=new Float32Array(i.length),L=new c(p,3),s=e=>(e=(e%1+1)%1,e<1/6?.25+3*e:e<.5?.75:e<2/3?.25+3*(2/3-e):.25),h=i.length/3;for(let e=0;e<h;e++){const t=e/h;a[e*3]=s(t+1/3),a[e*3+1]=s(t),a[e*3+2]=s(t-1/3)}y.setAttribute("position",new c(i,3)).setAttribute("color",new c(a,3)).setAttribute("displacement",L);const o=new G({id:"r184-custom-attribute-lines",version:1,attributes:["position","color"],vertex:"// WebGL2-only GLSL",fragment:"// WebGL2-only GLSL",passes:{shadow:"depth",depth:"// no shadow pass"},bindings:{schema:{amplitude:"f32",opacity:"f32"},values:{amplitude:0,opacity:.3}},maxDisplacement:0});o.transparent=!0;o.blending="additive";o.depthTest=!1;o.depthWrite=!1;n.setMeshGLSL(o,{primitiveMode:"line-strip",additiveDrawRange:!0,outputColorSpace:"display",vertexStreams:[{attribute:"position",location:0,components:3},{attribute:"color",location:1,components:3},{attribute:"displacement",location:2,components:3}],vertex:`#version 300 es
+precision highp float;
+layout(location=0) in vec3 position;
+layout(location=1) in vec3 rgb;
+layout(location=2) in vec3 displacement;
+uniform mat4 modelView,projectionGL;
+uniform float amplitude;
+out vec3 vColor;
+void main(){vColor=rgb;gl_Position=projectionGL*(modelView*vec4(position+amplitude*displacement,1.));}`,fragment:`#version 300 es
+precision highp float;
+in vec3 vColor;
+uniform float opacity;
+out vec4 c;
+void main(){c=vec4(vColor,opacity);}`,depth:`#version 300 es
+precision highp float;
+void main(){}`});const u=new M(y,o);u.rotation.x=.2;m.add(u);function S(){r.aspect=innerWidth/innerHeight,r.updateProjectionMatrix(),n.setPixelRatio(devicePixelRatio),n.setSize(innerWidth,innerHeight)}S();addEventListener("resize",S);function g(){if(n.deviceState!=="ready"||j.isContextLost())return;const e=Date.now()*.001;u.rotation.y=.25*e,o.bindings.values.amplitude=Math.sin(.5*e);for(let t=0;t<p.length;t++)p[t]+=.3*(.5-Math.random());L.needsUpdate=!0,n.render(m,r),v.update()}b.has("manual")?Object.assign(window,{lineFrame:g}):n.setAnimationLoop(g);
