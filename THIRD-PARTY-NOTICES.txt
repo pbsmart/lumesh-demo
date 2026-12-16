@@ -9,3 +9,5 @@ Caravaggio, Basket of Fruit: faithful public-domain reproduction (embedded file 
 FloorsCheckerboard_S_Diffuse.jpg: original r184 checkerboard, bundled unmodified.
 Convex disc.png and custom attributes water.jpg: bundled unmodified from the pinned official examples.
 The webcam is not started automatically, recorded, or uploaded.
+Helvetiker typeface JSON is distributed from the pinned Three.js reference. The MgOpen font license and the original README are included in reference/examples/fonts/.
+The third-party raw helix_201.xyz data has not been redistributed.
